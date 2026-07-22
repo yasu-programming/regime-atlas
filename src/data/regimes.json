@@ -195,20 +195,15 @@
     "periods": [
       {
         "from": 1972,
-        "to": 1976,
+        "to": 1975,
         "regime": "socialist",
-        "note": "Socialism as a founding constitutional principle"
+        "note": "ムジブル・ラフマン政権の国有化・一党制(BAKSAL)期"
       },
       {
-        "from": 1977,
-        "to": 2010,
-        "regime": "capitalist"
-      },
-      {
-        "from": 2011,
+        "from": 1976,
         "to": null,
-        "regime": "socialist",
-        "note": "Secularism and socialism restored as constitutional principles"
+        "regime": "capitalist",
+        "note": "2011年憲法改正で socialism の文言は復活したが市場経済のため資本主義に分類"
       }
     ]
   },
@@ -283,14 +278,14 @@
       {
         "from": 2006,
         "to": 2019,
-        "regime": "socialist",
-        "note": "Movement for Socialism government"
+        "regime": "capitalist",
+        "note": "自称社会主義政権(21世紀の社会主義)だが複数政党制・市場経済のため資本主義に分類"
       },
       {
         "from": 2020,
         "to": null,
-        "regime": "socialist",
-        "note": "Movement for Socialism government"
+        "regime": "capitalist",
+        "note": "自称社会主義政権(21世紀の社会主義)だが複数政党制・市場経済のため資本主義に分類"
       }
     ]
   },
@@ -504,7 +499,8 @@
       {
         "from": 1917,
         "to": 1948,
-        "regime": "capitalist"
+        "regime": "capitalist",
+        "note": "中華民国期"
       },
       {
         "from": 1949,
@@ -737,8 +733,8 @@
       {
         "from": 2007,
         "to": 2017,
-        "regime": "socialist",
-        "note": "Correa's self-described Citizens' Revolution"
+        "regime": "capitalist",
+        "note": "自称社会主義政権(21世紀の社会主義)だが複数政党制・市場経済のため資本主義に分類"
       },
       {
         "from": 2018,
@@ -878,12 +874,13 @@
     "periods": []
   },
   "Far Eastern SSR": {
+    "nameJa": "極東共和国→ソ連領",
     "periods": [
       {
         "from": 1920,
-        "to": 1922,
+        "to": 1991,
         "regime": "socialist",
-        "note": "Far Eastern Republic, Soviet buffer state"
+        "note": "極東共和国（ソヴィエトの緩衝国家）、1922年以降はソ連領"
       }
     ]
   },
@@ -1202,14 +1199,9 @@
     "periods": [
       {
         "from": 1947,
-        "to": 1975,
-        "regime": "capitalist"
-      },
-      {
-        "from": 1976,
         "to": null,
-        "regime": "socialist",
-        "note": "Constitution defines India as a socialist republic; mixed economy"
+        "regime": "capitalist",
+        "note": "1976年憲法改正で socialist の文言はあるが、複数政党制の混合経済（1991年に経済自由化）のため資本主義に分類"
       }
     ]
   },
@@ -2162,12 +2154,19 @@
     ]
   },
   "South Russia": {
+    "nameJa": "南ロシア（白軍政権）",
     "periods": [
       {
         "from": 1917,
-        "to": 1920,
-        "regime": "capitalist",
-        "note": "Anti-Bolshevik White administration"
+        "to": 1921,
+        "regime": "other",
+        "note": "ロシア内戦期のデニーキン白軍政権（南ロシア政府）"
+      },
+      {
+        "from": 1922,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "内戦終結後はソ連領"
       }
     ]
   },
@@ -2199,8 +2198,8 @@
       {
         "from": 1978,
         "to": null,
-        "regime": "socialist",
-        "note": "Official name: Democratic Socialist Republic; mixed economy"
+        "regime": "capitalist",
+        "note": "国名は民主社会主義共和国だが1977年以降は開放経済のため資本主義に分類"
       }
     ]
   },
@@ -2264,15 +2263,16 @@
     "nameJa": "シリア",
     "periods": [
       {
-        "from": 1946,
-        "to": 1962,
-        "regime": "capitalist"
+        "from": 1963,
+        "to": 2024,
+        "regime": "socialist",
+        "note": "バアス党政権。2024年12月のアサド政権崩壊で終了"
       },
       {
-        "from": 1963,
+        "from": 2025,
         "to": null,
-        "regime": "socialist",
-        "note": "Ba'athist Arab socialism"
+        "regime": "other",
+        "note": "政権移行期のため未分類"
       }
     ]
   },
@@ -2582,12 +2582,19 @@
     "periods": []
   },
   "White Russia": {
+    "nameJa": "ロシア（白軍勢力圏→ソ連領）",
     "periods": [
       {
-        "from": 1919,
+        "from": 1917,
+        "to": 1921,
+        "regime": "other",
+        "note": "ロシア内戦期の白軍（反ボリシェヴィキ）勢力圏"
+      },
+      {
+        "from": 1922,
         "to": 1991,
         "regime": "socialist",
-        "note": "Belorussian Soviet Socialist Republic"
+        "note": "内戦終結後はソ連領。1930年図ではこの名前がソ連全域を指す（上流データの表記）"
       }
     ]
   },
