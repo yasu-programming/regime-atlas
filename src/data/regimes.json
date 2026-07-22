@@ -1,0 +1,2686 @@
+{
+  "Afghanistan": {
+    "nameJa": "アフガニスタン",
+    "periods": [
+      {
+        "from": 1919,
+        "to": 1977,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1978,
+        "to": 1992,
+        "regime": "socialist",
+        "note": "PDPA and successor socialist republic"
+      },
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Albania": {
+    "nameJa": "アルバニア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1943,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1944,
+        "to": 1991,
+        "regime": "socialist"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Algeria": {
+    "nameJa": "アルジェリア",
+    "periods": [
+      {
+        "from": 1962,
+        "to": 1989,
+        "regime": "socialist",
+        "note": "FLN state and constitutional socialism"
+      },
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Algeria (France)": {
+    "periods": []
+  },
+  "American Samoa": {
+    "periods": []
+  },
+  "Andorra": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Angola": {
+    "nameJa": "アンゴラ",
+    "periods": [
+      {
+        "from": 1975,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "MPLA People's Republic"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Angola (Portugal)": {
+    "periods": []
+  },
+  "Anguilla": {
+    "periods": []
+  },
+  "Annam": {
+    "periods": []
+  },
+  "Antarctica": {
+    "periods": []
+  },
+  "Antigua and Barbuda": {
+    "periods": [
+      {
+        "from": 1981,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Argentina": {
+    "nameJa": "アルゼンチン",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Armenia": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1920,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1921,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Armenian SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Australia": {
+    "nameJa": "オーストラリア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Austria": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1937,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1945,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Azerbaijan": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1920,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1921,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Azerbaijan SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Bahamas": {
+    "periods": [
+      {
+        "from": 1973,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Bangladesh": {
+    "periods": [
+      {
+        "from": 1972,
+        "to": 1976,
+        "regime": "socialist",
+        "note": "Socialism as a founding constitutional principle"
+      },
+      {
+        "from": 1977,
+        "to": 2010,
+        "regime": "capitalist"
+      },
+      {
+        "from": 2011,
+        "to": null,
+        "regime": "socialist",
+        "note": "Secularism and socialism restored as constitutional principles"
+      }
+    ]
+  },
+  "Barbados": {
+    "periods": [
+      {
+        "from": 1966,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Belgian Congo": {
+    "periods": []
+  },
+  "Belgium": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Belize": {
+    "periods": [
+      {
+        "from": 1981,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Benin": {
+    "nameJa": "ベナン",
+    "periods": [
+      {
+        "from": 1960,
+        "to": 1974,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1975,
+        "to": 1990,
+        "regime": "socialist",
+        "note": "People's Republic of Benin"
+      },
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Bhutan": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist",
+        "note": "Independent monarchy/non-socialist state"
+      }
+    ]
+  },
+  "Bolivia": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 2005,
+        "regime": "capitalist"
+      },
+      {
+        "from": 2006,
+        "to": 2019,
+        "regime": "socialist",
+        "note": "Movement for Socialism government"
+      },
+      {
+        "from": 2020,
+        "to": null,
+        "regime": "socialist",
+        "note": "Movement for Socialism government"
+      }
+    ]
+  },
+  "Bosnia and Herzegovina": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Botswana": {
+    "periods": [
+      {
+        "from": 1966,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Brazil": {
+    "nameJa": "ブラジル",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "British Raj": {
+    "periods": []
+  },
+  "British Somaliland": {
+    "periods": []
+  },
+  "Brunei": {
+    "periods": [
+      {
+        "from": 1984,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Bulgaria": {
+    "nameJa": "ブルガリア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1945,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1946,
+        "to": 1990,
+        "regime": "socialist"
+      },
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Burkina Faso": {
+    "nameJa": "ブルキナファソ",
+    "periods": [
+      {
+        "from": 1960,
+        "to": 1982,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1983,
+        "to": 1987,
+        "regime": "socialist",
+        "note": "Sankara's revolutionary socialist government"
+      },
+      {
+        "from": 1988,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Burma": {
+    "nameJa": "ビルマ",
+    "periods": [
+      {
+        "from": 1948,
+        "to": 1961,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1962,
+        "to": 1988,
+        "regime": "socialist",
+        "note": "Burmese Way to Socialism"
+      },
+      {
+        "from": 1989,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Burundi": {
+    "periods": [
+      {
+        "from": 1962,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Byelarus": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Cambodia": {
+    "nameJa": "カンボジア",
+    "periods": [
+      {
+        "from": 1953,
+        "to": 1974,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1975,
+        "to": 1989,
+        "regime": "socialist",
+        "note": "Khmer Rouge and People's Republic periods"
+      },
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Cameroon": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Canada": {
+    "nameJa": "カナダ",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Central African Republic": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Ceylon": {
+    "periods": []
+  },
+  "Chad": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Chile": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1969,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1970,
+        "to": 1973,
+        "regime": "socialist",
+        "note": "Allende's Popular Unity socialist government"
+      },
+      {
+        "from": 1974,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "China": {
+    "nameJa": "中国",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1948,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1949,
+        "to": null,
+        "regime": "socialist",
+        "note": "People's Republic of China"
+      }
+    ]
+  },
+  "Chinese Warlords": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1948,
+        "regime": "other",
+        "note": "Fragmented warlord administrations"
+      }
+    ]
+  },
+  "Chinese warlords": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1948,
+        "regime": "other",
+        "note": "Fragmented warlord administrations"
+      }
+    ]
+  },
+  "Cochin China": {
+    "periods": []
+  },
+  "Colombia": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Congo": {
+    "nameJa": "コンゴ共和国",
+    "periods": [
+      {
+        "from": 1960,
+        "to": 1968,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1969,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "People's Republic of the Congo"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Congo (France)": {
+    "periods": []
+  },
+  "Costa Rica": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Croatia": {
+    "periods": [
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Cuba": {
+    "nameJa": "キューバ",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1958,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1959,
+        "to": null,
+        "regime": "socialist",
+        "note": "Cuban Revolution and socialist state"
+      }
+    ]
+  },
+  "Cyprus": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Cyraneica (UK Lybia)": {
+    "periods": []
+  },
+  "Czech Republic": {
+    "periods": [
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Czechoslovakia": {
+    "nameJa": "チェコスロバキア",
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1947,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1948,
+        "to": 1989,
+        "regime": "socialist"
+      },
+      {
+        "from": 1990,
+        "to": 1992,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Danzig": {
+    "periods": [
+      {
+        "from": 1920,
+        "to": 1939,
+        "regime": "capitalist",
+        "note": "Free City of Danzig"
+      }
+    ]
+  },
+  "Denmark": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Djibouti": {
+    "periods": [
+      {
+        "from": 1977,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Dominica": {
+    "periods": [
+      {
+        "from": 1978,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Dominican Republic": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Dominion of Newfoundland": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1949,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Dutch East Indies": {
+    "periods": []
+  },
+  "Dutch Guinea": {
+    "periods": []
+  },
+  "East Germany": {
+    "nameJa": "東ドイツ",
+    "periods": [
+      {
+        "from": 1949,
+        "to": 1990,
+        "regime": "socialist",
+        "note": "German Democratic Republic"
+      }
+    ]
+  },
+  "East Prussia": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1945,
+        "regime": "capitalist",
+        "note": "Part of Germany"
+      }
+    ]
+  },
+  "Ecuador": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 2006,
+        "regime": "capitalist"
+      },
+      {
+        "from": 2007,
+        "to": 2017,
+        "regime": "socialist",
+        "note": "Correa's self-described Citizens' Revolution"
+      },
+      {
+        "from": 2018,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Egypt": {
+    "nameJa": "エジプト",
+    "periods": [
+      {
+        "from": 1922,
+        "to": 1960,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1961,
+        "to": 1971,
+        "regime": "socialist",
+        "note": "Nasser-era Arab socialism"
+      },
+      {
+        "from": 1972,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "El Salvador": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Emirate of Bin Shal'an": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1938,
+        "regime": "other",
+        "note": "Tribal emirate; no modern regime classification"
+      }
+    ]
+  },
+  "Empire of Japan": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1945,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Equatorial Guinea": {
+    "periods": [
+      {
+        "from": 1968,
+        "to": 1969,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1970,
+        "to": 1979,
+        "regime": "socialist",
+        "note": "Macías one-party revolutionary state"
+      },
+      {
+        "from": 1980,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Eritrea": {
+    "periods": [
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Eritrea (Italy)": {
+    "periods": []
+  },
+  "Estonia": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1939,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1940,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Estonian SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Ethiopia": {
+    "nameJa": "エチオピア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1935,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1941,
+        "to": 1973,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1974,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Derg and People's Democratic Republic"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Ethiopia (Italy)": {
+    "periods": []
+  },
+  "Far Eastern SSR": {
+    "periods": [
+      {
+        "from": 1920,
+        "to": 1922,
+        "regime": "socialist",
+        "note": "Far Eastern Republic, Soviet buffer state"
+      }
+    ]
+  },
+  "Fezzan (Frech Lybia)": {
+    "periods": []
+  },
+  "Fiji": {
+    "periods": [
+      {
+        "from": 1970,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Finland": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "France": {
+    "nameJa": "フランス",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "French Cameroons": {
+    "periods": []
+  },
+  "French Equatorial Africa": {
+    "periods": []
+  },
+  "French Guiana": {
+    "periods": []
+  },
+  "French Indo-China": {
+    "periods": []
+  },
+  "French Somaliland": {
+    "periods": []
+  },
+  "French West Africa": {
+    "periods": []
+  },
+  "Gabon": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Gambia, The": {
+    "periods": [
+      {
+        "from": 1965,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Georgia": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1920,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1921,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Georgian SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Germany": {
+    "nameJa": "ドイツ",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1945,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Germany (France)": {
+    "periods": []
+  },
+  "Germany (Soviet)": {
+    "periods": []
+  },
+  "Germany (UK)": {
+    "periods": []
+  },
+  "Germany (USA)": {
+    "periods": []
+  },
+  "Ghana": {
+    "periods": [
+      {
+        "from": 1957,
+        "to": 1959,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1960,
+        "to": 1966,
+        "regime": "socialist",
+        "note": "Nkrumah's officially socialist program"
+      },
+      {
+        "from": 1967,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Gilbert and Elice Islands": {
+    "periods": []
+  },
+  "Gold Coast": {
+    "periods": []
+  },
+  "Greece": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Greenland": {
+    "periods": []
+  },
+  "Grenada": {
+    "nameJa": "グレナダ",
+    "periods": [
+      {
+        "from": 1974,
+        "to": 1978,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1979,
+        "to": 1983,
+        "regime": "socialist",
+        "note": "People's Revolutionary Government"
+      },
+      {
+        "from": 1984,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Guadeloupe": {
+    "periods": []
+  },
+  "Guam": {
+    "periods": []
+  },
+  "Guatemala": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Guinea": {
+    "nameJa": "ギニア",
+    "periods": [
+      {
+        "from": 1958,
+        "to": 1984,
+        "regime": "socialist",
+        "note": "Touré's socialist one-party state"
+      },
+      {
+        "from": 1985,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Guinea-Bissau": {
+    "periods": [
+      {
+        "from": 1974,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "PAIGC one-party socialist state"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Guinea-Bissau (Portugal)": {
+    "periods": []
+  },
+  "Guyana": {
+    "periods": [
+      {
+        "from": 1966,
+        "to": 1969,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1970,
+        "to": 1992,
+        "regime": "socialist",
+        "note": "Co-operative Republic and Burnham's socialist program"
+      },
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Hail": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1921,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Haiti": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Hejaz": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1925,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Honduras": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Hong Kong": {
+    "periods": []
+  },
+  "Hungary": {
+    "nameJa": "ハンガリー",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1948,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1949,
+        "to": 1989,
+        "regime": "socialist"
+      },
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Iceland": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "India": {
+    "nameJa": "インド",
+    "periods": [
+      {
+        "from": 1947,
+        "to": 1975,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1976,
+        "to": null,
+        "regime": "socialist",
+        "note": "Constitution defines India as a socialist republic; mixed economy"
+      }
+    ]
+  },
+  "Indonesia": {
+    "nameJa": "インドネシア",
+    "periods": [
+      {
+        "from": 1945,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Iran": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Iraq": {
+    "nameJa": "イラク",
+    "periods": [
+      {
+        "from": 1932,
+        "to": 1962,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1963,
+        "to": 2003,
+        "regime": "socialist",
+        "note": "Ba'athist Arab socialism"
+      },
+      {
+        "from": 2004,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Ireland": {
+    "periods": [
+      {
+        "from": 1922,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Israel": {
+    "periods": [
+      {
+        "from": 1948,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Italian Somaliland": {
+    "periods": []
+  },
+  "Italy": {
+    "nameJa": "イタリア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Ivory Coast": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Jamaica": {
+    "periods": [
+      {
+        "from": 1962,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Jamaica (UK)": {
+    "periods": []
+  },
+  "Japan": {
+    "nameJa": "日本",
+    "periods": [
+      {
+        "from": 1952,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Japan (USA)": {
+    "periods": []
+  },
+  "Jordan": {
+    "periods": [
+      {
+        "from": 1946,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Kazakhstan": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Kenya": {
+    "periods": [
+      {
+        "from": 1963,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Korea (USA)": {
+    "periods": []
+  },
+  "Korea (USSR)": {
+    "periods": []
+  },
+  "Korea, Democratic People's Republic of": {
+    "nameJa": "北朝鮮",
+    "periods": [
+      {
+        "from": 1948,
+        "to": null,
+        "regime": "socialist",
+        "note": "Democratic People's Republic of Korea"
+      }
+    ]
+  },
+  "Korea, Republic of": {
+    "nameJa": "韓国",
+    "periods": [
+      {
+        "from": 1948,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Kuwait": {
+    "periods": [
+      {
+        "from": 1961,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Kyrgyzstan": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Laos": {
+    "nameJa": "ラオス",
+    "periods": [
+      {
+        "from": 1953,
+        "to": 1974,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1975,
+        "to": null,
+        "regime": "socialist",
+        "note": "Lao People's Democratic Republic"
+      }
+    ]
+  },
+  "Latvia": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1939,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1940,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Latvian SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Lebanon": {
+    "periods": [
+      {
+        "from": 1943,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Lesotho": {
+    "periods": [
+      {
+        "from": 1966,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Liberia": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Libya": {
+    "nameJa": "リビア",
+    "periods": [
+      {
+        "from": 1951,
+        "to": 1968,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1969,
+        "to": 2011,
+        "regime": "socialist",
+        "note": "Gaddafi's Arab socialist Jamahiriya"
+      },
+      {
+        "from": 2012,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Libya (IT)": {
+    "periods": []
+  },
+  "Liechtenstein": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Lithuania": {
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1939,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1940,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Lithuanian SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Luxembourg": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Macedonia": {
+    "periods": [
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Madagascar": {
+    "nameJa": "マダガスカル",
+    "periods": [
+      {
+        "from": 1960,
+        "to": 1974,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1975,
+        "to": 1992,
+        "regime": "socialist",
+        "note": "Democratic Republic of Madagascar"
+      },
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Madagascar (France)": {
+    "periods": []
+  },
+  "Malawi": {
+    "periods": [
+      {
+        "from": 1964,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Malaysia": {
+    "periods": [
+      {
+        "from": 1957,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Mali": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": 1968,
+        "regime": "socialist",
+        "note": "Keïta's socialist one-party government"
+      },
+      {
+        "from": 1969,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Malta": {
+    "periods": [
+      {
+        "from": 1964,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Manchuria": {
+    "periods": [
+      {
+        "from": 1932,
+        "to": 1945,
+        "regime": "capitalist",
+        "note": "Japanese-backed Manchukuo"
+      }
+    ]
+  },
+  "Mandatory Palestine (GB)": {
+    "periods": []
+  },
+  "Martinique": {
+    "periods": []
+  },
+  "Martinique (France)": {
+    "periods": []
+  },
+  "Mauritania": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Mesopotamia (GB)": {
+    "periods": []
+  },
+  "Mexico": {
+    "nameJa": "メキシコ",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Moldova": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Mongolia": {
+    "nameJa": "モンゴル",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1923,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1924,
+        "to": 1992,
+        "regime": "socialist",
+        "note": "Mongolian People's Republic"
+      },
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Montenegro": {
+    "periods": [
+      {
+        "from": 2006,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Montserrat": {
+    "periods": []
+  },
+  "Morocco": {
+    "periods": [
+      {
+        "from": 1956,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Morocco (France)": {
+    "periods": []
+  },
+  "Mozambique": {
+    "nameJa": "モザンビーク",
+    "periods": [
+      {
+        "from": 1975,
+        "to": 1990,
+        "regime": "socialist",
+        "note": "People's Republic under FRELIMO"
+      },
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Mozambique (Portugal)": {
+    "periods": []
+  },
+  "Muscat and Oman": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1970,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Namibia": {
+    "periods": [
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Nepal": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist",
+        "note": "Independent monarchy/non-socialist state"
+      }
+    ]
+  },
+  "Netherlands": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Netherlands Antilles": {
+    "periods": []
+  },
+  "New Caledonia": {
+    "periods": []
+  },
+  "New Hebrides": {
+    "periods": []
+  },
+  "New Zealand": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Nicaragua": {
+    "nameJa": "ニカラグア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1978,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1979,
+        "to": 1990,
+        "regime": "socialist",
+        "note": "Sandinista government"
+      },
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Niger": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Nigeria": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Niue": {
+    "periods": [
+      {
+        "from": 1974,
+        "to": null,
+        "regime": "other",
+        "note": "Self-governing state in free association; shown as other"
+      }
+    ]
+  },
+  "Northern Rhodesia": {
+    "periods": []
+  },
+  "Norway": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Nyasaland": {
+    "periods": []
+  },
+  "Oman": {
+    "periods": [
+      {
+        "from": 1951,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Oman (British Raj)": {
+    "periods": []
+  },
+  "Ottoman Sultanate": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1922,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Pakistan": {
+    "periods": [
+      {
+        "from": 1947,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Panama": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Papua New Guinea": {
+    "periods": [
+      {
+        "from": 1975,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Paraguay": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Peru": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Philippines": {
+    "periods": [
+      {
+        "from": 1946,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Poland": {
+    "nameJa": "ポーランド",
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1944,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1945,
+        "to": 1989,
+        "regime": "socialist"
+      },
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Portugal": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Puerto Rico": {
+    "periods": []
+  },
+  "Qatar": {
+    "periods": [
+      {
+        "from": 1971,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Rapa Nui": {
+    "periods": []
+  },
+  "Rattanakosin Kingdom": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1932,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Rhodesia": {
+    "periods": [
+      {
+        "from": 1965,
+        "to": 1979,
+        "regime": "capitalist",
+        "note": "Unrecognized Rhodesian state"
+      }
+    ]
+  },
+  "Rio De Oro": {
+    "periods": []
+  },
+  "Romania": {
+    "nameJa": "ルーマニア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1946,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1947,
+        "to": 1989,
+        "regime": "socialist"
+      },
+      {
+        "from": 1990,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Russia": {
+    "nameJa": "ロシア",
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1922,
+        "regime": "socialist",
+        "note": "Russian Revolution to formation of the USSR"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Rwanda": {
+    "periods": [
+      {
+        "from": 1962,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Rwanda (Belgium)": {
+    "periods": []
+  },
+  "Saar Protectorate": {
+    "periods": []
+  },
+  "Saint Barthelemy": {
+    "periods": []
+  },
+  "Saint Kitts and Nevis": {
+    "periods": [
+      {
+        "from": 1983,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Saint Lucia": {
+    "periods": [
+      {
+        "from": 1979,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Saint Martin": {
+    "periods": []
+  },
+  "Saint Vincent and the Grenadines": {
+    "periods": [
+      {
+        "from": 1979,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Saipan": {
+    "periods": []
+  },
+  "Samoa": {
+    "periods": [
+      {
+        "from": 1962,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Saudi Arabia": {
+    "nameJa": "サウジアラビア",
+    "periods": [
+      {
+        "from": 1932,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Senegal": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Serbia": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Siam": {
+    "periods": [
+      {
+        "from": 1932,
+        "to": 1939,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Sierra Leone": {
+    "periods": [
+      {
+        "from": 1961,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Slovakia": {
+    "periods": [
+      {
+        "from": 1993,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Slovenia": {
+    "periods": [
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Somalia": {
+    "nameJa": "ソマリア",
+    "periods": [
+      {
+        "from": 1960,
+        "to": 1968,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1969,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Somali Democratic Republic under scientific socialism"
+      },
+      {
+        "from": 1992,
+        "to": 2011,
+        "regime": "other",
+        "note": "State collapse and fragmented authority"
+      },
+      {
+        "from": 2012,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "South Africa": {
+    "nameJa": "南アフリカ",
+    "periods": [
+      {
+        "from": 1961,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "South Russia": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1920,
+        "regime": "capitalist",
+        "note": "Anti-Bolshevik White administration"
+      }
+    ]
+  },
+  "Southern Cameroon": {
+    "periods": []
+  },
+  "Southern Rhodesia": {
+    "periods": []
+  },
+  "Spain": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Spanish Sahara": {
+    "periods": []
+  },
+  "Sri Lanka": {
+    "periods": [
+      {
+        "from": 1948,
+        "to": 1977,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1978,
+        "to": null,
+        "regime": "socialist",
+        "note": "Official name: Democratic Socialist Republic; mixed economy"
+      }
+    ]
+  },
+  "Sudan": {
+    "periods": [
+      {
+        "from": 1956,
+        "to": 1968,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1969,
+        "to": 1985,
+        "regime": "socialist",
+        "note": "Nimeiry's Sudanese Socialist Union state"
+      },
+      {
+        "from": 1986,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Suriname": {
+    "periods": [
+      {
+        "from": 1975,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Swaziland": {
+    "periods": [
+      {
+        "from": 1968,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Sweden": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Switzerland": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Syria": {
+    "nameJa": "シリア",
+    "periods": [
+      {
+        "from": 1946,
+        "to": 1962,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1963,
+        "to": null,
+        "regime": "socialist",
+        "note": "Ba'athist Arab socialism"
+      }
+    ]
+  },
+  "Syria (France)": {
+    "periods": []
+  },
+  "Taiwan": {
+    "periods": [
+      {
+        "from": 1945,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Tajikistan": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Tanzania, United Republic of": {
+    "nameJa": "タンザニア",
+    "periods": [
+      {
+        "from": 1961,
+        "to": 1966,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1967,
+        "to": 1985,
+        "regime": "socialist",
+        "note": "Ujamaa and Arusha Declaration"
+      },
+      {
+        "from": 1986,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Thailand": {
+    "periods": [
+      {
+        "from": 1939,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Tibet": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1951,
+        "regime": "other",
+        "note": "De facto theocratic Tibetan government"
+      }
+    ]
+  },
+  "Togo": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Tonga": {
+    "periods": [
+      {
+        "from": 1970,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Tonkin": {
+    "periods": []
+  },
+  "Trinidad": {
+    "periods": [
+      {
+        "from": 1962,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Tripolitana (UK Lybia)": {
+    "periods": []
+  },
+  "Trucial Oman": {
+    "periods": []
+  },
+  "Tunisia": {
+    "periods": [
+      {
+        "from": 1956,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Turkey": {
+    "nameJa": "トルコ",
+    "periods": [
+      {
+        "from": 1923,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Turkish Cypriot-administered area": {
+    "periods": []
+  },
+  "Turkmenistan": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Turks and Caicos Islands": {
+    "periods": []
+  },
+  "USSR": {
+    "nameJa": "ソビエト連邦",
+    "periods": [
+      {
+        "from": 1922,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Union of Soviet Socialist Republics"
+      }
+    ]
+  },
+  "Uganda": {
+    "periods": [
+      {
+        "from": 1962,
+        "to": 1968,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1969,
+        "to": 1971,
+        "regime": "socialist",
+        "note": "Obote's Common Man's Charter"
+      },
+      {
+        "from": 1972,
+        "to": 1979,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1980,
+        "to": 1985,
+        "regime": "socialist",
+        "note": "Second Obote government and socialist program"
+      },
+      {
+        "from": 1986,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Ukraine": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1920,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1921,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Ukrainian SSR period"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Union of South Africa": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1961,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "United Arab Emirates": {
+    "periods": [
+      {
+        "from": 1971,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "United Kingdom": {
+    "nameJa": "イギリス",
+    "periods": [
+      {
+        "from": 1922,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "United Kingdom of Great Britain and Ireland": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1922,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "United States": {
+    "nameJa": "アメリカ合衆国",
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "United States Virgin Islands": {
+    "periods": []
+  },
+  "Uruguay": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Uzbekistan": {
+    "periods": [
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Venezuela": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 2004,
+        "regime": "capitalist"
+      },
+      {
+        "from": 2005,
+        "to": null,
+        "regime": "socialist",
+        "note": "Bolivarian government's declared socialism of the 21st century"
+      }
+    ]
+  },
+  "Vietnam": {
+    "nameJa": "ベトナム",
+    "periods": [
+      {
+        "from": 1945,
+        "to": null,
+        "regime": "socialist",
+        "note": "Democratic Republic of Vietnam and unified socialist republic"
+      }
+    ]
+  },
+  "Walbis Bay": {
+    "periods": []
+  },
+  "Wallis and Futuna Islands": {
+    "periods": []
+  },
+  "West Germany": {
+    "periods": [
+      {
+        "from": 1949,
+        "to": 1990,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Western Sahara": {
+    "periods": []
+  },
+  "White Russia": {
+    "periods": [
+      {
+        "from": 1919,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Belorussian Soviet Socialist Republic"
+      }
+    ]
+  },
+  "Xinjiang": {
+    "periods": [
+      {
+        "from": 1917,
+        "to": 1949,
+        "regime": "other",
+        "note": "Warlord-led and contested regional administrations"
+      }
+    ]
+  },
+  "Yemen": {
+    "nameJa": "イエメン",
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1966,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1967,
+        "to": 1990,
+        "regime": "socialist",
+        "note": "South Yemen was a Marxist state; shared map NAME limits geographic distinction"
+      },
+      {
+        "from": 1991,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Yemen (UK)": {
+    "periods": []
+  },
+  "Yugoslavia": {
+    "nameJa": "ユーゴスラビア",
+    "periods": [
+      {
+        "from": 1918,
+        "to": 1944,
+        "regime": "capitalist"
+      },
+      {
+        "from": 1945,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Socialist Federal Republic of Yugoslavia"
+      }
+    ]
+  },
+  "Zaire": {
+    "periods": [
+      {
+        "from": 1960,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Zaire (Belgium)": {
+    "periods": []
+  },
+  "Zambia": {
+    "periods": [
+      {
+        "from": 1964,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "Zambian Humanism and one-party socialist orientation"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  },
+  "Zimbabwe": {
+    "periods": [
+      {
+        "from": 1980,
+        "to": 1991,
+        "regime": "socialist",
+        "note": "ZANU government's declared Marxist-socialist orientation"
+      },
+      {
+        "from": 1992,
+        "to": null,
+        "regime": "capitalist"
+      }
+    ]
+  }
+}
